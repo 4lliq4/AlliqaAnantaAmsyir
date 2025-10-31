@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do List Kita</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="container">
+    <h1>To-Do List Kita</h1>
+
+    <div class="form-section">
+      <input type="text" id="taskInput" placeholder="Tambahkan to-do..." />
+      <input type="date" id="dateInput" />
+      <button id="addBtn">+</button>
+    </div>
+
+    <div class="filter-section">
+      <button id="filterAll">Semua</button>
+      <button id="filterPending">Proses</button>
+      <button id="filterDone">Selesai</button>
+      <button id="deleteAll">Hapus semua</button>
+    </div>
+
+    <table id="taskTable">
+      <thead>
+        <tr>
+          <th>Task</th>
+          <th>Tenggat</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="taskList">
+        <tr><td colspan="4" style="text-align:center;">No task found</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
